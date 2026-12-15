@@ -1,102 +1,132 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
+  <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>amazon</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer"
-    />
+    <title>Rishizon | Storefront demo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link rel="stylesheet" href="style.css">
-
-
-</head>
-
-<body>
+  </head>
+  <body>
     <header>
-        <div class="navbar">
-            <div class="nav-logo border">
-                <div class="logo"></div>
-            </div>
-            <div class="nav-adress border">
-                <P class="add-first"> Deliver to</p>
-                <div class="add-icon">
-                    <i class="fa-solid fa-location-dot"></i>
-                    <p class="add-sec"> india</p>
-                </div>
-            </div>
-            <div class="nav-search">
-                <select>
-                    <option>All</option>
-                </select class="search-select">
-                <input placeholder="search amazon" class="search-input">
-                <div class="search-icon">
-                    <i class="fa-solid fa-magnifying-glass"></i>
-                </div>
-            </div>
-            <div class="nav-sign border">
-                <p><span>hello,sign in</span></p>
-                <p class="nav-second">Account & lists</p>
+      <div class="navbar">
+        <div class="nav-logo border">
+          <div class="logo">
+          </div>
+        </div>
+        <div class="nav-adress border">
+          <P class="add-first"> Deliver to</p>
+          <div class="add-icon">
+            <i class="fa-solid fa-location-dot">
+            </i>
+            <p class="add-sec"> India</p>
+          </div>
+        </div>
+        <form class="nav-search" role="search">
+          <select class="search-select" aria-label="Category">
+            <option value="">All</option>
+          </select>
+          <input type="search" placeholder="Search categories" aria-label="Search categories" class="search-input">
+          <button class="search-icon" aria-label="Search" type="submit">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true">
+            </i>
+          </button>
+        </form>
+        <div class="nav-sign border">
+          <p>
+            <span>Hello, sign in</span>
+          </p>
+          <p class="nav-second">Account & lists</p>
         </div>
         <div class="nav-return border">
-            <p><span>returns</span></p>
-            <p class="nav-second ">&orders</p>
+          <p>
+            <span>returns</span>
+          </p>
+          <p class="nav-second ">&orders</p>
         </div>
         <div class="nav-cart border">
-            <i class="fa-solid fa-cart-shopping"></i>
-            cart
+          <i class="fa-solid fa-cart-shopping">
+          </i> cart </div>
         </div>
-        </div>
-
         <div class="panel">
-        <div class="panel-all">
-            All
-        </div>
-        <div class="panel-ops">
+          <div class="panel-all"> All </div>
+          <div class="panel-ops">
             <p>Today's deals</p>
-                <p>customer service</p>
-                <p>registery</p>
-               <p>gift cards</p>
-                <p>sell</p>
+            <p>customer service</p>
+            <p>Registry</p>
+            <p>gift cards</p>
+            <p>sell</p>
+          </div>
+          <div class="panel-deals"> shop deals in electronics </div>
         </div>
-        <div class="panel-deals">
-            shop deals in electronics
-        </div>
-
-     
-    </header>
-    <div class="hero-section">
-    </div>
-    <div class="shop-section">
+      </header>
+      <div class="hero-section">
+      </div>
+      <p id="results" role="status">
+      </p>
+      <div class="shop-section">
         <div class="box1 box">
-            <div class="box-content">
+          <div class="box-content">
             <h2>Health and personal care</h2>
-            <div class="box-image" style="background-image: url('https://laopinion.com/wp-content/uploads/sites/3/2021/07/productos-cuidado-personal-shutterstock_1544385542.jpg?quality=80&strip=all&w=1200');"></div>
-                <p>see more</p>
-                </div>
+            <div class="box-image" style="background-image: url('https://laopinion.com/wp-content/uploads/sites/3/2021/07/productos-cuidado-personal-shutterstock_1544385542.jpg?quality=80&strip=all&w=1200');">
             </div>
-         <div class="box2 box">
-            <div class="box-content">
-                <h2>christmas toys</h2>
-                <div class="box-image" style="background-image: url('https://th.bing.com/th/id/OIP.QsqZQsPDomBLhlCgLtIxwgHaHu?rs=1&pid=ImgDetMain');"></div>
-                    <p>see more</p>
-                    </div>
-         </div>
+            <p>see more</p>
+          </div>
+        </div>
+        <div class="box2 box">
+          <div class="box-content">
+            <h2>Christmas toys</h2>
+            <div class="box-image" style="background-image: url('https://th.bing.com/th/id/OIP.QsqZQsPDomBLhlCgLtIxwgHaHu?rs=1&pid=ImgDetMain');">
+            </div>
+            <p>see more</p>
+          </div>
+        </div>
         <div class="box3 box">
-            <div class="box-content">
-                <h2>fashion wear</h2>
-                <div class="box-image" style="background-image: url('https://i.pinimg.com/originals/0d/2b/77/0d2b77b14bcd3e6ddc0675bdac5fd02d.jpg');"></div>
-                    <p>see more</p>
-                    </div>
+          <div class="box-content">
+            <h2>Fashion wear</h2>
+            <div class="box-image" style="background-image: url('https://i.pinimg.com/originals/0d/2b/77/0d2b77b14bcd3e6ddc0675bdac5fd02d.jpg');">
+            </div>
+            <p>see more</p>
+          </div>
         </div>
         <div class="box4 box">
-            <div class="box-content">
-                <h2>video games </h2>
-                <div class="box-image" style="background-image: url('https://th.bing.com/th/id/OIP.dkjEUd67ShR00i5kuZhgKQHaEK?rs=1&pid=ImgDetMain');"></div>
-                    <p>see more</p>
-                    </div>
+          <div class="box-content">
+            <h2>Video games</h2>
+            <div class="box-image" style="background-image: url('https://th.bing.com/th/id/OIP.dkjEUd67ShR00i5kuZhgKQHaEK?rs=1&pid=ImgDetMain');">
+            </div>
+            <p>see more</p>
+          </div>
         </div>
-</div>
-</body>
+      </div>
+    <script>
+    const form = document.querySelector('.nav-search');
+    const input = form.querySelector('input');
+    const category = form.querySelector('select');
+    const cards = Array.from(document.querySelectorAll('.shop-section .box'));
+    const labels = cards.map(card => card.querySelector('h2').textContent.trim());
+    for (const label of labels) category.add(new Option(label, label));
 
-</html>
+    function filter(query, category) {
+      const term = query.trim().toLowerCase();
+      return labels.filter(title => (!category || title === category) && title.toLowerCase().includes(term));
+    }
+
+    function refresh() {
+      const matches = filter(input.value, category.value);
+      cards.forEach((card, index) => {
+        card.hidden = !matches.includes(labels[index]);
+      });
+      document.getElementById('results').textContent = matches.length
+        ? matches.length + (matches.length === 1 ? ' category' : ' categories')
+        : 'No matches. Clear the search and select All.';
+    }
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      refresh();
+      document.getElementById('results').scrollIntoView({block: 'nearest'});
+    });
+    input.addEventListener('input', refresh);
+    category.addEventListener('change', refresh);
+  </script>
+  </body>
+  </html>
