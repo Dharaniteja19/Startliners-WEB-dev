@@ -169,3 +169,14 @@
   .box, .panel-ops { width: 100%; }
   .panel-ops { line-height: 2; }
 }
+
+
+.logo { background-size: contain; background-position: center; background-repeat: no-repeat; }
+.hero-section { background-position: center top; }
+
+.toy-art {
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle, #fff4cb, #f0b48d);
+  font-size: clamp(6rem, 14vw, 10rem);
+}
